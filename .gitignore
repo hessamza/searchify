@@ -1,0 +1,109 @@
+# Binaries for programs and plugins
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Test binary, built with `go test -c`
+*.test
+
+# Output of the go coverage tool, specifically when used with LiteIDE
+*.out
+
+# Dependency directories
+vendor/
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Application binaries
+/app
+/main
+/cmd/app/app
+/cmd/app/*.exe
+
+# Build artifacts
+*.a
+*.o
+*.so
+
+# IDE - VSCode
+.vscode/
+*.code-workspace
+
+# IDE - Cursor
+.cursor/
+
+# IDE - JetBrains
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# IDE - GoLand
+.idea_modules/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+logs/
+*.log.*
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+*.bak
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Elasticsearch/OpenSearch
+.elasticsearch/
+.opensearch/
+
+# Docker
+docker-compose.override.yml
+
+# Coverage reports
+coverage.html
+coverage.txt
+coverage.xml
+
+# Test files
+testdata/
+*.test.go.bak
+
+# Air (live reload) temp files
+tmp/
+
+# Local configuration
+config.local.yaml
+config.local.yml
+
+# Secrets
+secrets/
+*.pem
+*.key
+*.crt
+
